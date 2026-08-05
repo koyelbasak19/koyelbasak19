@@ -17,7 +17,7 @@ B.Tech Information Technology Student, University of Calcutta (2022–2026)
 * Portfolio: [https://koyelbasak19.github.io/portfolio/](https://koyelbasak19.github.io/portfolio/)
 * LinkedIn: https://linkedin.com/in/koyelbasak
 * GitHub: https://github.com/koyelbasak19
-* Email: [koyelbasak19@gmail.com](mailto:koyelbasak19@gmail.com)
+* Email: [koyelbasak19@gmail.com](mailto:koyelbasak752@gmail.com)
 * LeetCode: https://leetcode.com/u/koyelbasak19/
 
 ---
