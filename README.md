@@ -1,6 +1,6 @@
 # Koyel Basak
 Data Analytics Enthusiast | Frontend Developer | MERN Stack Developer  
-B.Tech Information Technology Student, JIS College of Engineering (2022–2026)  
+B.Tech Information Technology Student, University of Calcutta (2022–2026)  
 > I build modern web applications using React and Node.js.
 
 ---
@@ -15,10 +15,10 @@ B.Tech Information Technology Student, JIS College of Engineering (2022–2026)
 
 ## Contact
 * Portfolio: [https://koyelbasak19.github.io/portfolio/](https://koyelbasak19.github.io/portfolio/)
-* LinkedIn: [https://linkedin.com/in/koyelbasak](https://linkedin.com/in/koyelbasak)
-* GitHub: [https://github.com/koyelbasak19](https://github.com/koyelbasak19)
+* LinkedIn: https://linkedin.com/in/koyelbasak
+* GitHub: https://github.com/koyelbasak19
 * Email: [koyelbasak19@gmail.com](mailto:koyelbasak19@gmail.com)
-* LeetCode: [https://leetcode.com/u/koyelbasak19/](https://leetcode.com/u/koyelbasak19/)
+* LeetCode: https://leetcode.com/u/koyelbasak19/
 
 ---
 
@@ -77,7 +77,8 @@ Developed a browser-based memory game with sound effects, animations, and high-s
 ---
 
 ## Education
-**JIS College of Engineering, Kalyani**  
+
+**University of Calcutta**  
 Bachelor of Technology – Information Technology (2022–2026)  
 CGPA: 8.02 (Till Date)  
 
